@@ -1,0 +1,15 @@
+{
+  "name": "top-5-cuisines-website",
+  "version": "1.0.0",
+  "description": "A beautiful website showcasing the top 5 cuisines around the world",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["cuisines", "food", "website", "html", "css"],
+  "author": "Anshul Amol Jadhav",
+  "license": "MIT"
+}
